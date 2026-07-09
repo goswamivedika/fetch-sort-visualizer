@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+
+#bars{
+    width: 90%;
+    height: 400px;
+    margin: 30px auto;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 10px;
+    border-bottom: 2px solid black;
+}
+
+.bar{
+    width: 60px;
+    background: royalblue;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    transition: height 0.4s;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#fetchBtn,
+#sortBtn{
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    margin: 0;
+}
